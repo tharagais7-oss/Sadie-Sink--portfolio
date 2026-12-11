@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unofficial Sadie Sink fan portfolio">
+    <title>Sadie Sink | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HOME -->
+<header id="header">
+    <div class="container">
+        <nav>
+            <a href="#header" class="logo">SADIE<span>SINK</span></a>
+
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+
+        <div class="header-text">
+            <p>Actress</p>
+            <h1>Hi, I'm <span>Sadie</span><br>Sink From America</h1>
+        </div>
+
+        <img class="hero-img"
+        src="https://media.vogue.es/photos/629206350b822a0911d6033f/master/w_1600%2Cc_limit/DL_u511871_012.jpg"
+        alt="Sadie Sink portrait">
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <div class="about-row">
+
+            <div class="about-col-1">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/armani-beauty-sadie-sink-64b8d09be3386.jpg?resize=768%3A%2A"
+                alt="Sadie Sink about portrait">
+            </div>
+
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+
+                <p>
+                    I'm Sadie Sink, an American actress known for my performances
+                    in film, television and theatre. I am widely recognized for
+                    playing Max Mayfield in Stranger Things.
+                </p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills',this)">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience',this)">Experience</p>
+                    <p class="tab-links" onclick="opentab('education',this)">Education</p>
+                </div>
+
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Acting</span><br>Film and television performances</li>
+                        <li><span>Theatre</span><br>Stage performances</li>
+                        <li><span>Creative Arts</span><br>Character interpretation</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2017 - Present</span><br>Stranger Things</li>
+                        <li><span>2021</span><br>Fear Street Trilogy</li>
+                        <li><span>2025</span><br>O'Dessa</li>
+                        <li><span>2025</span><br>Romeo & Juliet - Theatre</li>
+                    </ul>
+                </div>
+
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>Early Career</span><br>Broadway theatre performances</li>
+                        <li><span>2013</span><br>Annie - Broadway</li>
+                        <li><span>2017</span><br>The Audience - Theatre</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-film"></i>
+                <h2>Film Acting</h2>
+                <p>Performing memorable characters in films and movies.</p>
+                <a href="#portfolio">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-masks-theater"></i>
+                <h2>Theatre</h2>
+                <p>Bringing stories and characters to life on stage.</p>
+                <a href="#portfolio">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-camera"></i>
+                <h2>Creative Arts</h2>
+                <p>Exploring creative storytelling and artistic performances.</p>
+                <a href="#portfolio">Learn more</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+
+        <div class="work-list">
+
+            <div class="work">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+                alt="Laptop on a desk">
+
+                <div class="layer">
+                    <h3>My Workspace</h3>
+                    <p>A laptop setup for creative work and inspiration.</p>
+                    <a href="#contact">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="work">
+                <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=900"
+                alt="Laptop and notebook workspace">
+
+                <div class="layer">
+                    <h3>Creative Planning</h3>
+                    <p>A laptop and notebook for ideas and planning.</p>
+                    <a href="#contact">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="work">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                alt="Hands typing on a laptop">
+
+                <div class="layer">
+                    <h3>Digital Workspace</h3>
+                    <p>Working on a laptop and bringing ideas to life.</p>
+                    <a href="#contact">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <a href="https://www.imdb.com/name/nm5584750/"
+        target="_blank" rel="noopener" class="btn">See more</a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <div class="row">
+
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:sadie@gmail.com">sadie@gmail.com</a>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:9876543210">9876543210</a>
+                </p>
+
+                <a href="#" class="btn btn2" id="download-cv">Download CV</a>
+            </div>
+
+            <div class="contact-right">
+                <form id="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="8" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                    <p id="form-status"></p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="copyright">
+    <p>Copyright © Sadie Sink Fan Portfolio. Made with <i class="fa-solid fa-heart"></i></p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
